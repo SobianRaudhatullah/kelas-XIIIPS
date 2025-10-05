@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url("foto kelas.jpg") no-repeat center center/cover;
+    color: white;
+    position: relative;
+    min-height: 100vh;
+}
+
+/* Overlay gelap di belakang */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+header {
+    text-align: center;
+    padding: 80px 20px 50px;
+    z-index: 1;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* ===== STRUKTUR ORGANISASI ===== */
+.struktur {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    border-radius: 20px;
+    margin: 0 10%;
+}
+
+.struktur h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10%;
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== ALBUM KELAS (GAYA INSTAGRAM) ===== */
+.album {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.album h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+/* Grid rapat dan rata tengah */
+.foto-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Foto kotak kecil seragam */
+.foto-grid img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover */
+.foto-grid img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+    position: relative;
+    z-index: 1;
+    margin-top: 50px;
+}
+
+/* logo kelas */
+.logo-kelas {
+    width: 180px;
+    margin-top: 30px;
+    border-radius: 30px;
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.center-card {
+    grid-column: 1 /-1; /* bikin dia ambil satu baris penuh */
+    justify-self: center;
+    width: 250px;
+} 
+
+/* ====== POPUP FOTO BESAR ====== */
+.popup {
+    display: none; /* awalnya disembunyikan */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup img {
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.3);
+}
+
+.popup .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}

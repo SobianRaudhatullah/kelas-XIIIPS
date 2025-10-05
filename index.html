@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Kelas XII IPS 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <header>
+        <h1>XII IPS 3</h1>  
+        <p>"keluarga besar XII IPS 3"</p>
+        <!-- Tambahkam logo kelas-->
+         <img src="logo kelas.jpg" alt="logo kelas" class="logo-kelas">
+    </header>
+
+
+    <section class="struktur">
+        <h2>Struktur kelas XII IPS 3</h2>
+        <div class="grid">
+
+            <div class="card">
+                <img src="sobian.jpg" alt="ketua kelas">
+                <h3>Ketua kelass</h3>
+                <p><strong>Sobian Raudhatullah</strong></p>
+            </div>
+
+            <div class="card">
+                <img src="" alt="">
+                <h3>wali kelas</h3>
+                <p><strong>Ibu fuji </strong></p>
+            </div>
+
+            <div class="card">
+                <img src="" alt="">
+                <h3>Wakil Ketua</h3>
+                <p><strong>Wahyu Nugraha</strong></p>
+            </div>
+
+            <div class="card">
+                <img src="" alt="">
+                <h3>Sekretaris</h3>
+                <p><strong>Reza Ilmansyah</strong></p>
+            </div>
+
+            <div class="card">
+                <img src="" alt="">
+                <h3>Sekretaris</h3>
+                <p><strong>Aura Meilani</strong></p>
+            </div>
+
+            <div class="card">
+                <img src="" alt="">
+                <h3>Bendahara</h3>
+                <p><strong>Santi Susanti</strong></p>
+            </div>
+
+             <div class="card">
+                <img src="" alt="">
+                <h3>Bendahara</h3>
+                <p><strong>Linda rahmawan</strong></p>
+            </div>
+
+            <div class="card">
+                <img src="" alt="">
+                <h3>keagamaan</h3>
+                <p><strong>idham kholid</strong></p>
+            </div>
+
+            <div class="card">
+                <img src="" alt="">
+                <h3>keagamaan</h3>
+                <p><strong>aisyah</strong></p>
+            </div>
+
+            <div class="card center-card">
+                <img src="" alt="">
+                <h3>keamanan</h3>
+                <p><strong>nur</strong></p>
+            </div>
+
+           
+            </div>
+
+        </div>
+    </section>
+
+    <section class="album">
+    <h2>Album Kelas XII IPS 3</h2>
+    <div class="foto-grid">
+        <img src="foto 1.jpg" alt="foto 1" onclick="showImage(this)">
+        <img src="foto2.jpg" alt="foto 2" onclick="showImage(this)">
+        <img src="foto3.jpg" alt="foto 3" onclick="showImage(this)">
+        <img src="foto4.jpg" alt="foto 4" onclick="showImage(this)">
+        <img src="foto5.jpg" alt="foto 5" onclick="showImage(this)">
+        <img src="foto6.jpg" alt="foto 6" onclick="showImage(this)">
+        <img src="foto 7.jpg" alt="foto 7" onclick="showImage(this)">
+        <img src="foto 8.jpg" alt="foto 8" onclick="showImage(this)">
+        <img src="foto9.jpg" alt="foto 9" onclick="showImage(this)">
+        <img src="foto10.jpg" alt="foto 10" onclick="showImage(this)">
+    </div>
+</section>
+
+<!-- Popup untuk gambar -->
+<div id="popup" class="popup">
+    <span class="close" onclick="closeImage()">&times;</span>
+    <img id="popup-img" src="">
+</div>
+
+<footer>
+    <p>@ 2025 SMA NEGERI 1 CIAMPEL | XII IPS 3</p>
+</footer>
+
+<script>
+function showImage(element) {
+    const popup = document.getElementById('popup');
+    const popupImg = document.getElementById('popup-img');
+    popup.style.display = 'flex';
+    popupImg.src = element.src;
+}
+
+function closeImage() {
+    document.getElementById('popup').style.display = 'none';
+}
+</script>
